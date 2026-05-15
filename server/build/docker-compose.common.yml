@@ -84,6 +84,8 @@ services:
     build:
       context: .
       dockerfile: ./Dockerfile.opensearch
+      args:
+        OPENSEARCH_VERSION: ${OPENSEARCH_VERSION:-3.0.0}
     networks:
       - mm-test
     environment:
